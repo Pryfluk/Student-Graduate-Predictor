@@ -1,4 +1,4 @@
-# Student Graduation Predictor Thai.ver 🎓
+# Student Graduation Predictor 🎓
 
 ## 🎓 About this Project
 

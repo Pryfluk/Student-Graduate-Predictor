@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+*.csv
+*.xlsx
+data/
+
+# Credentials / API keys
+service_account.json
+.env
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Model / output
+*.pkl
+*.joblib
+output/
